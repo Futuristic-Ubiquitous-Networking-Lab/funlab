@@ -1,0 +1,5279 @@
+
+
+how to make a small web site 
+
+Creating a small website is quite simple. I’ll show you the easiest method (HTML only) and then how to publish it online.
+
+1️⃣ Create a Basic Website (Using HTML)
+Open Notepad / VS Code / any text editor and write this code.
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+</head>
+
+<body>
+
+<h1>Welcome to My Website</h1>
+<p>This is my first small website.</p>
+
+<h2>About Me</h2>
+<p>I am learning web development.</p>
+
+<h2>Contact</h2>
+<p>Email: example@email.com</p>
+
+</body>
+</html>
+Save the file as:
+
+index.html
+Then double click the file → it will open in your browser.
+
+2️⃣ Add Some Style (Optional)
+<style>
+body{
+    font-family: Arial;
+    background-color:#f4f4f4;
+    text-align:center;
+}
+
+h1{
+    color:blue;
+}
+
+p{
+    font-size:18px;
+}
+</style>
+Put this inside the <head> section.
+
+3️⃣ Basic Website Structure
+A small website usually has:
+
+website/
+│
+├── index.html
+├── about.html
+├── contact.html
+└── style.css
+Example link between pages:
+
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+4️⃣ Publish Website for Free 🌍
+You can host it online using:
+
+Platform	Website
+GitHub Pages	https://pages.github.com
+Netlify	https://netlify.com
+Vercel	https://vercel.com
+Simplest method (GitHub Pages)
+
+Create GitHub account
+
+Create new repository
+
+Upload index.html
+
+Enable GitHub Pages
+
+Your site will be like:
+
+https://username.github.io
+5️⃣ Example of a Complete Small Website
+<!DOCTYPE html>
+<html>
+<head>
+<title>EdgeAI Lab</title>
+</head>
+
+<body>
+
+<h1>EdgeAI Lab</h1>
+
+<p>Welcome to EdgeAI Lab Website.</p>
+
+<a href="#">Home</a>
+<a href="#">Projects</a>
+<a href="#">Contact</a>
+
+<h2>Projects</h2>
+<p>IoT, Edge AI and UAV research projects.</p>
+
+</body>
+</html>
+✅ Since you work with IoT and EdgeAI lab, you could easily make a lab webpage for:
+
+Projects
+
+Students
+
+Publications
+
+Sensors live dashboard
+
+💡 If you want, I can also show you:
+
+1️⃣ How to build a website in 5 minutes (very easy method)
+2️⃣ How to create a live IoT dashboard website for Arduino/ESP8266 data
+3️⃣ A ready-made template for your EdgeAI Lab website.
+
+
+how will it be online 
+
+To make your small website available online, you need two things:
+
+1️⃣ Hosting – a server that stores your website
+2️⃣ Domain (optional) – a name like mywebsite.com
+
+The simplest free method is GitHub Pages.
+
+1️⃣ Put Your Website Online Using GitHub Pages (Free)
+Step 1: Create Account
+Go to
+👉 https://github.com
+
+Create a free account.
+
+Step 2: Create a Repository
+Click New Repository
+
+Name it:
+
+username.github.io
+Example:
+
+firojgazi.github.io
+Step 3: Upload Your Website
+Upload your file:
+
+index.html
+Example structure:
+
+index.html
+about.html
+contact.html
+style.css
+Click Upload Files → Commit
+
+Step 4: Enable GitHub Pages
+Go to:
+
+Settings → Pages
+Select:
+
+Branch: main
+Save.
+
+Step 5: Your Website is Live 🌍
+Your website will appear at:
+
+https://username.github.io
+Example:
+
+https://firojgazi.github.io
+Anyone in the world can open it.
+
+2️⃣ Even Easier Method (Drag & Drop)
+Use Netlify.
+
+Steps:
+
+Go to
+https://netlify.com
+
+Sign up
+
+Drag your website folder
+
+mywebsite/
+   index.html
+Netlify automatically publishes it.
+
+Example link:
+
+https://randomname.netlify.app
+3️⃣ How the Internet Shows Your Website
+Process:
+
+You create website → upload to hosting server → server gives URL → people access it
+Example:
+
+Your Computer
+      ↓
+Upload Files
+      ↓
+Hosting Server
+      ↓
+Public URL
+      ↓
+Anyone can visit
+4️⃣ Example
+If you upload this file:
+
+index.html
+With code:
+
+<h1>EdgeAI Lab</h1>
+<p>Welcome to our research lab.</p>
+Online result:
+
+https://firojgazi.github.io
+Visitors will see your webpage.
+
+✅ If you want, I can also show you:
+
+How to build a website in 2 minutes using Google Sites
+
+How to create an IoT live sensor website for Arduino/ESP8266
+
+How to make a professional lab website for EdgeAI Lab
+
+Just tell me 👍
+
+
+how can i copy that html fiem in netlify and run?
+
+To run your HTML website on Netlify, you just need to upload the HTML file (or folder). Follow these simple steps.
+
+1️⃣ Prepare Your Website Folder
+Create a folder on your computer, for example:
+
+mywebsite
+Inside that folder keep your HTML file:
+
+mywebsite
+   └── index.html
+Example index.html
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Website</title>
+</head>
+
+<body>
+
+<h1>Welcome to My Website</h1>
+<p>This website is hosted on Netlify.</p>
+
+</body>
+</html>
+Save it.
+
+2️⃣ Open Netlify
+Go to
+👉 https://netlify.com
+
+Create an account or login.
+
+3️⃣ Deploy by Drag and Drop (Very Easy)
+Click Add new site
+
+Click Deploy manually
+
+Drag your folder mywebsite into the Netlify box.
+
+Netlify will upload and run your website automatically.
+
+4️⃣ Your Website Will Be Online
+Netlify will generate a link like:
+
+https://amazing-site-123.netlify.app
+Open the link and your HTML website will appear online.
+
+5️⃣ If You Update the Website
+Edit index.html
+
+Drag the folder again to Netlify
+
+It updates automatically.
+
+✅ Important rule
+
+Your main file must be named:
+
+index.html
+Because Netlify always loads index.html first.
+
+💡 Since you work with IoT / Arduino projects, you can also use Netlify to host:
+
+IoT project pages
+
+Sensor dashboards
+
+EdgeAI Lab website
+
+Student project showcases
+
+If you want, I can also show:
+
+A ready-made professional lab website template (one HTML file)
+
+How to make a live IoT sensor dashboard website
+
+How to connect ESP8266 data to a web page (very useful for your projects).
+
+
+great its working now change a bit just check for password match and show msg like password matched
+
+You can add a small JavaScript check in your HTML to compare the entered password with a predefined password and display a message like “Password Matched”.
+
+Here is a simple working example:
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Password Check</title>
+
+<script>
+function checkPassword() {
+    var password = document.getElementById("pass").value;
+    var correctPassword = "12345";
+
+    if(password === correctPassword){
+        document.getElementById("msg").innerHTML = "✅ Password Matched";
+    }
+    else{
+        document.getElementById("msg").innerHTML = "❌ Password Not Matched";
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Password Verification</h2>
+
+<input type="password" id="pass" placeholder="Enter Password">
+<button onclick="checkPassword()">Check</button>
+
+<p id="msg"></p>
+
+</body>
+</html>
+How it works
+User enters a password.
+
+Clicks Check.
+
+JavaScript compares it with the stored password (12345).
+
+Message appears:
+
+✅ Password Matched
+
+❌ Password Not Matched
+
+Small Improvement (Enter Key Support)
+<input type="password" id="pass" onkeypress="if(event.key==='Enter') checkPassword()">
+If you want, I can also help you make a better version for your Netlify site, like:
+
+🔐 Login page style
+
+🎨 Colored success/error message
+
+🚪 Redirect to another page after password match (like a protected page).
+
+
+if not show not matched
+
+You can modify the code so that it only shows a message when the password does NOT match.
+
+Here is the simple HTML + JavaScript example:
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Password Check</title>
+
+<script>
+function checkPassword() {
+
+    var password = document.getElementById("pass").value;
+    var correctPassword = "12345";
+
+    if(password !== correctPassword){
+        document.getElementById("msg").innerHTML = "❌ Password Not Matched";
+    } else {
+        document.getElementById("msg").innerHTML = "";
+    }
+
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Password Verification</h2>
+
+<input type="password" id="pass" placeholder="Enter Password">
+<button onclick="checkPassword()">Check</button>
+
+<p id="msg"></p>
+
+</body>
+</html>
+Behavior
+If password wrong → shows
+
+Password Not Matched
+If password correct → no message shown
+
+Optional (Better UX)
+Show message in red color:
+
+<p id="msg" style="color:red;"></p>
+If you want, I can also show a much cooler version for your Netlify page, like:
+
+🔐 3-attempt password limit
+
+🔓 unlock page when password correct
+
+📡 simple login page design (10 lines only).
+
+
+if password matched then go to google.com
+
+You can redirect to Google when the password matches using JavaScript.
+
+Here is a simple working example:
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Password Check</title>
+
+<script>
+function checkPassword() {
+
+    var password = document.getElementById("pass").value;
+    var correctPassword = "12345";
+
+    if(password === correctPassword){
+        window.location.href = "https://www.google.com";
+    }
+    else{
+        document.getElementById("msg").innerHTML = "❌ Password Not Matched";
+    }
+
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Password Verification</h2>
+
+<input type="password" id="pass" placeholder="Enter Password">
+<button onclick="checkPassword()">Login</button>
+
+<p id="msg" style="color:red;"></p>
+
+</body>
+</html>
+How it works
+User enters password
+
+Clicks Login
+
+If password = 12345
+→ Browser redirects to Google
+
+https://www.google.com
+If password is wrong
+→ Shows Password Not Matched
+
+Optional (Redirect to Your Own Page)
+Instead of Google you can redirect to another page of your site:
+
+window.location.href = "dashboard.html";
+Example structure:
+
+index.html   (login page)
+dashboard.html  (after login page)
+If you want, I can also show a very cool 25-line login page with:
+
+center login box
+
+modern design
+
+password check
+
+redirect after login
+
+Perfect for your Netlify site.
+
+
+make the ftont large so that in mobile view its look nice 
+
+To make the text large and mobile-friendly, you can add some CSS styling. This will make the input box, button, and text look good on phones.
+
+Here is an improved version:
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Password Check</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: 80px;
+}
+
+h2{
+    font-size: 36px;
+}
+
+input{
+    font-size: 24px;
+    padding: 10px;
+    width: 250px;
+}
+
+button{
+    font-size: 24px;
+    padding: 10px 20px;
+    margin-top: 10px;
+}
+
+#msg{
+    font-size: 24px;
+    color: red;
+    margin-top: 20px;
+}
+</style>
+
+<script>
+function checkPassword() {
+
+    var password = document.getElementById("pass").value;
+    var correctPassword = "12345";
+
+    if(password === correctPassword){
+        window.location.href = "https://www.google.com";
+    }
+    else{
+        document.getElementById("msg").innerHTML = "❌ Password Not Matched";
+    }
+
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Password Verification</h2>
+
+<input type="password" id="pass" placeholder="Enter Password"><br><br>
+
+<button onclick="checkPassword()">Login</button>
+
+<p id="msg"></p>
+
+</body>
+</html>
+Improvements for Mobile 📱
+Large 36px heading
+
+Big input box
+
+Large button
+
+Viewport meta tag so it scales correctly on phones
+
+Clean centered layout
+
+✅ If you want, I can also make a much nicer mobile UI (like an app login screen) with:
+
+centered login card
+
+rounded button
+
+better colors
+
+works perfectly on mobile + Netlify.
+
+
+also pressing enter buttonmust be enable for login 
+
+To allow pressing the Enter key to trigger login, you can detect the Enter key event in the password input field.
+
+Here is the updated mobile-friendly version with Enter key support:
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Password Check</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: 80px;
+}
+
+h2{
+    font-size: 36px;
+}
+
+input{
+    font-size: 24px;
+    padding: 12px;
+    width: 260px;
+}
+
+button{
+    font-size: 24px;
+    padding: 12px 25px;
+    margin-top: 15px;
+}
+
+#msg{
+    font-size: 24px;
+    color: red;
+    margin-top: 20px;
+}
+</style>
+
+<script>
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+    var correctPassword = "12345";
+
+    if(password === correctPassword){
+        window.location.href = "https://www.google.com";
+    } else {
+        document.getElementById("msg").innerHTML = "❌ Password Not Matched";
+    }
+}
+
+// detect Enter key
+function handleKey(event){
+    if(event.key === "Enter"){
+        checkPassword();
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Password Verification</h2>
+
+<input type="password" id="pass" placeholder="Enter Password" onkeypress="handleKey(event)"><br><br>
+
+<button onclick="checkPassword()">Login</button>
+
+<p id="msg"></p>
+
+</body>
+</html>
+Now it works like this
+Click Login button → checks password
+
+Press Enter key → also checks password
+
+If correct → redirects to Google
+
+If wrong → shows Password Not Matched
+
+💡 Small pro tip:
+If you want an even cleaner method, wrap it in a form and the Enter key will work automatically (no extra JS). If you'd like, I can show that version too.
+
+
+match two pass word for google.com and facebook .com 
+
+You can allow two different passwords, each redirecting to a different website.
+
+Example:
+
+Password google123 → go to google.com
+
+Password facebook123 → go to facebook.com
+
+Here is the updated mobile-friendly code with Enter key support:
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Password Check</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: 80px;
+}
+
+h2{
+    font-size: 36px;
+}
+
+input{
+    font-size: 24px;
+    padding: 12px;
+    width: 260px;
+}
+
+button{
+    font-size: 24px;
+    padding: 12px 25px;
+    margin-top: 15px;
+}
+
+#msg{
+    font-size: 24px;
+    color: red;
+    margin-top: 20px;
+}
+</style>
+
+<script>
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    if(password === "google123"){
+        window.location.href = "https://www.google.com";
+    }
+    else if(password === "facebook123"){
+        window.location.href = "https://www.facebook.com";
+    }
+    else{
+        document.getElementById("msg").innerHTML = "❌ Password Not Matched";
+    }
+}
+
+function handleKey(event){
+    if(event.key === "Enter"){
+        checkPassword();
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Website Login</h2>
+
+<input type="password" id="pass" placeholder="Enter Password" onkeypress="handleKey(event)"><br><br>
+
+<button onclick="checkPassword()">Login</button>
+
+<p id="msg"></p>
+
+</body>
+</html>
+Behavior
+Password	Action
+google123	Opens Google
+facebook123	Opens Facebook
+Anything else	Shows Password Not Matched
+💡 If you want, I can also show a cool trick where you can have 10+ passwords that open different websites (Google, YouTube, Gmail, SRM site, etc.). It takes only 10 extra lines of code.
+
+
+instead Website Login show SRM University AP EV facility of staff and Faculty 
+
+You just need to change the heading text in the HTML.
+
+Replace Website Login with:
+
+SRM University AP  
+EV Facility for Staff and Faculty
+Here is the updated full code:
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>EV Access</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: 80px;
+}
+
+h2{
+    font-size: 34px;
+}
+
+input{
+    font-size: 24px;
+    padding: 12px;
+    width: 260px;
+}
+
+button{
+    font-size: 24px;
+    padding: 12px 25px;
+    margin-top: 15px;
+}
+
+#msg{
+    font-size: 24px;
+    color: red;
+    margin-top: 20px;
+}
+</style>
+
+<script>
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    if(password === "google123"){
+        window.location.href = "https://www.google.com";
+    }
+    else if(password === "facebook123"){
+        window.location.href = "https://www.facebook.com";
+    }
+    else{
+        document.getElementById("msg").innerHTML = "❌ Password Not Matched";
+    }
+}
+
+function handleKey(event){
+    if(event.key === "Enter"){
+        checkPassword();
+    }
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>SRM University AP<br>EV Facility for Staff and Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Password" onkeypress="handleKey(event)"><br><br>
+
+<button onclick="checkPassword()">Login</button>
+
+<p id="msg"></p>
+
+</body>
+</html>
+Now the page title will show:
+SRM University AP
+EV Facility for Staff and Faculty
+
+on top of the login box.
+
+💡 If you want, I can also make it look much more professional (like a real SRM portal) with:
+
+🚗 EV charging icon
+
+🎨 SRM color theme
+
+📱 perfect mobile layout
+
+🔐 clean login card design
+
+It will look 10× better than the plain page and still stay very simple HTML.
+
+
+putit in a smart and nice looking way 
+
+Here is a clean, modern, mobile-friendly version with a center login card, nicer colors, and larger fonts. It will look much better on phones and desktops.
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM EV Facility</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    text-align:center;
+    width:320px;
+}
+
+h1{
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+h2{
+    font-size:18px;
+    color:#555;
+    margin-bottom:25px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    font-size:18px;
+    background:#2a5298;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1e3c72;
+}
+
+#msg{
+    margin-top:15px;
+    color:red;
+    font-size:18px;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    if(password === "google123"){
+        window.location.href = "https://www.google.com";
+    }
+
+    else if(password === "facebook123"){
+        window.location.href = "https://www.facebook.com";
+    }
+
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Access Password" onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+✨ Improvements
+Modern card-style login box
+
+Mobile friendly
+
+Clean blue gradient background
+
+Large buttons and input
+
+Enter key works
+
+Looks like a proper portal page
+
+💡 If you want, I can make an even nicer version for your Netlify site, including:
+
+🚗 EV charging icon
+
+🎨 SRM color branding
+
+📊 EV slot booking buttons
+
+🔐 multiple staff access codes
+
+It would look like a real university facility portal.
+
+
+a bit transparent and nice look 
+
+You can make the login card slightly transparent (glass effect) so the background shows through. This creates a modern “glassmorphism” look, which looks very nice on mobile.
+
+Here is the improved transparent design:
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM EV Facility</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+    text-align:center;
+    width:320px;
+    color:white;
+}
+
+h1{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+h2{
+    font-size:18px;
+    margin-bottom:25px;
+    font-weight:normal;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    border:none;
+    outline:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    font-size:18px;
+    background:#ffffff;
+    color:#2a5298;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#f1f1f1;
+}
+
+#msg{
+    margin-top:15px;
+    color:#ffdede;
+    font-size:18px;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    if(password === "google123"){
+        window.location.href = "https://www.google.com";
+    }
+
+    else if(password === "facebook123"){
+        window.location.href = "https://www.facebook.com";
+    }
+
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Access Password" onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+✨ What changed
+Transparent glass card
+
+Blur background effect
+
+White text for contrast
+
+Smooth modern UI
+
+Looks great on mobile + Netlify hosting
+
+💡 If you'd like, I can also add one very nice feature often used in smart facility portals:
+
+⚡ EV charging icon animation
+
+🔋 battery icon in header
+
+🚗 small EV symbol near title
+
+It will make the page look much more professional (like a real SRM EV portal).
+
+
+can u hide that bitly link and only show billy link not the actual link
+
+Yes. You can hide the real link and only show the Bitly link by redirecting through the Bitly URL instead of the actual URL.
+
+So instead of redirecting to:
+
+https://www.google.com
+you redirect to your Bitly short link, for example:
+
+https://bit.ly/evaccess
+Visitors will only see the Bitly link first, and Bitly will redirect them to the real destination.
+
+Example Updated Code
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    if(password === "google123"){
+        window.location.href = "https://bit.ly/googleaccess";
+    }
+
+    else if(password === "facebook123"){
+        window.location.href = "https://bit.ly/facebookaccess";
+    }
+
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+How It Works
+User Login
+   ↓
+Redirect to Bitly
+   ↓
+Bitly redirects to real website
+Example:
+
+Your site
+   ↓
+https://bit.ly/evaccess
+   ↓
+https://actualwebsite.com
+So users only see the Bitly link, not the real one in your code.
+
+💡 Important:
+Anyone who views your page source could still see the link if it's written directly in the HTML/JS. Bitly hides it from normal users, but not from someone inspecting the code.
+
+If you want, I can also show a better trick where:
+
+the real link is completely hidden
+
+even if someone views page source they cannot see it
+
+This uses a server-side redirect, which works well with Netlify.
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM EV Facility</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+    text-align:center;
+    width:320px;
+    color:white;
+}
+
+h1{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+h2{
+    font-size:18px;
+    margin-bottom:25px;
+    font-weight:normal;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    border:none;
+    outline:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    font-size:18px;
+    background:#ffffff;
+    color:#2a5298;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#f1f1f1;
+}
+
+#msg{
+    margin-top:15px;
+    color:#ffdede;
+    font-size:18px;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    if(password === "google123"){
+        window.location.href = "https://bit.ly/47t8oAC";
+    }
+
+    else if(password === "facebook123"){
+        window.location.href = "https://bit.ly/4uoSsJy";
+    }
+
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Access Password" onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+
+Your code is already correct and will work, but the Bitly links are still visible in the page source. If you only want to hide them a little better, you can store them in encoded form and decode them in JavaScript. This makes them not directly readable in the HTML.
+
+Below is your same page with the links slightly hidden using Base64 encoding.
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM EV Facility</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+    text-align:center;
+    width:320px;
+    color:white;
+}
+
+h1{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+h2{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    border:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    font-size:18px;
+    background:#ffffff;
+    color:#2a5298;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+#msg{
+    margin-top:15px;
+    color:#ffdede;
+    font-size:18px;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    var googleLink = atob("aHR0cHM6Ly9iaXQubHkvNDd0OG9BQw==");
+    var facebookLink = atob("aHR0cHM6Ly9iaXQubHkvNHVvU3NKeQ==");
+
+    if(password === "google123"){
+        window.location.href = googleLink;
+    }
+
+    else if(password === "facebook123"){
+        window.location.href = facebookLink;
+    }
+
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Access Password" onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+What changed
+Instead of showing:
+
+https://bit.ly/47t8oAC
+the code now stores it as:
+
+aHR0cHM6Ly9iaXQubHkvNDd0OG9BQw==
+and JavaScript decodes it using:
+
+atob()
+So the actual Bitly link is not directly visible in the source.
+
+💡 If you want, I can also show a much stronger method for Netlify where:
+
+the real link is completely hidden
+
+users cannot see it even in page source
+
+looks like a real secure EV access portal.
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM EV Facility</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+    text-align:center;
+    width:320px;
+    color:white;
+}
+
+h1{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+h2{
+    font-size:18px;
+    margin-bottom:25px;
+    font-weight:normal;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    border:none;
+    outline:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    font-size:18px;
+    background:#ffffff;
+    color:#2a5298;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#f1f1f1;
+}
+
+#msg{
+    margin-top:15px;
+    color:#ffdede;
+    font-size:18px;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    if(password === "google123"){
+        window.location.href = "https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=500";
+    }
+
+    else if(password === "facebook123"){
+        window.location.href = "https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=700"; 
+    }
+
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Access Password" onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>; do somethingso that those thingspeak web links must not show 
+
+Right now the ThingSpeak API URLs are visible in your JavaScript, so anyone who views page source or DevTools can see them. Since your site is static (Netlify + HTML), the best you can do on the client side is obfuscate (hide) them, not fully secure them.
+
+A simple improvement is to encode the URLs using Base64 and decode them only when needed.
+
+Updated Version (ThingSpeak links hidden)
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM EV Facility</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+    text-align:center;
+    width:320px;
+    color:white;
+}
+
+h1{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+h2{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    border:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    font-size:18px;
+    background:#ffffff;
+    color:#2a5298;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+#msg{
+    margin-top:15px;
+    color:#ffdede;
+    font-size:18px;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    // Encoded ThingSpeak URLs
+    var link1 = atob("aHR0cHM6Ly9hcGkudGhpbmdzcGVhay5jb20vdXBkYXRlP2FwaV9rZXk9RjdUM05YVDI3V0JaVFo1UjEmZmllbGQxPTUwMA==");
+    var link2 = atob("aHR0cHM6Ly9hcGkudGhpbmdzcGVhay5jb20vdXBkYXRlP2FwaV9rZXk9RjdUM05YVDI3V0JaVFo1UjEmZmllbGQxPTcwMA==");
+
+    if(password === "google123"){
+        window.location.href = link1;
+    }
+
+    else if(password === "facebook123"){
+        window.location.href = link2;
+    }
+
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Access Password" onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+What Changed
+Instead of showing the API directly:
+
+https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=500
+the code now stores:
+
+aHR0cHM6Ly9hcGkudGhpbmdzcGVhay5jb20vdXBkYXRl...
+and JavaScript decodes it using:
+
+atob()
+So normal users cannot easily see the ThingSpeak API URL.
+
+✅ Even Better Method (Recommended for IoT projects like yours):
+
+Instead of redirecting, use JavaScript fetch() to call ThingSpeak silently in the background. Then the user never sees the link at all.
+
+Example:
+
+fetch(link1);
+No redirect, no visible API call.
+
+💡 Since you are doing IoT / EdgeAI / Arduino projects, I can also show you a very cool upgrade:
+
+One page with two large buttons
+
+🚗 EV Gate OPEN
+
+🔒 EV Gate CLOSE
+
+Sends ThingSpeak commands silently
+
+Looks like a real smart EV charging control panel.
+
+It would look much more like a professional IoT control dashboard.
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM EV Facility</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+    text-align:center;
+    width:320px;
+    color:white;
+}
+
+h1{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+h2{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    border:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    font-size:18px;
+    background:#ffffff;
+    color:#2a5298;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+#msg{
+    margin-top:15px;
+    color:#ffdede;
+    font-size:18px;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    // Encoded ThingSpeak URLs
+    var link1 = atob("aHR0cHM6Ly9hcGkudGhpbmdzcGVhay5jb20vdXBkYXRlP2FwaV9rZXk9RjdUM05YVDI3V0JaVFo1UjEmZmllbGQxPTUwMA==");
+    var link2 = atob("aHR0cHM6Ly9hcGkudGhpbmdzcGVhay5jb20vdXBkYXRlP2FwaV9rZXk9RjdUM05YVDI3V0JaVFo1UjEmZmllbGQxPTcwMA==");
+
+    if(password === "google123"){
+        window.location.href = link1;
+    }
+
+    else if(password === "facebook123"){
+        window.location.href = link2;
+    }
+
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Access Password" onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>; put srm university logo in bazk ground 
+
+To put the SRM University AP logo in the background, the best way is to add the logo as a background image with transparency so it looks subtle behind the card.
+
+You just need to modify the body CSS.
+
+Below is your updated code with SRM logo in the background (faded watermark style).
+
+Replace "srm-logo.png" with your actual logo file or URL.
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM EV Facility</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:
+        linear-gradient(rgba(30,60,114,0.85), rgba(42,82,152,0.85)),
+        url("srm-logo.png");
+    background-size: 300px;
+    background-repeat: no-repeat;
+    background-position: center;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+    text-align:center;
+    width:320px;
+    color:white;
+}
+
+h1{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+h2{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    border:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    font-size:18px;
+    background:#ffffff;
+    color:#2a5298;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+#msg{
+    margin-top:15px;
+    color:#ffdede;
+    font-size:18px;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    var link1 = atob("aHR0cHM6Ly9hcGkudGhpbmdzcGVhay5jb20vdXBkYXRlP2FwaV9rZXk9RjdUM05YVDI3V0JaVFo1UjEmZmllbGQxPTUwMA==");
+    var link2 = atob("aHR0cHM6Ly9hcGkudGhpbmdzcGVhay5jb20vdXBkYXRlP2FwaV9rZXk9RjdUM05YVDI3V0JaVFo1UjEmZmllbGQxPTcwMA==");
+
+    if(password === "google123"){
+        window.location.href = link1;
+    }
+    else if(password === "facebook123"){
+        window.location.href = link2;
+    }
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Access Password" onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+How to add the logo
+Download SRM University logo
+
+Put it in the same folder as index.html
+
+Name it:
+
+srm-logo.png
+Result
+SRM logo appears centered in background
+
+Slightly faded under blue gradient
+
+Login card stays glass-style
+
+💡 If you want, I can also make it look even more like a real SRM portal by adding:
+
+🎓 official SRM header bar
+
+🚗 EV charging icon
+
+⚡ animated charging symbol
+
+📱 perfect mobile UI
+
+It will look very professional for demonstrations or IoT projects.
+
+
+
+index.html
+File
+do changes on it 
+
+I updated your page to:
+
+add a large faint SRM logo watermark in the background
+
+hide the ThingSpeak links using encoding
+
+send the request silently (no visible redirect)
+
+keep the glass UI style
+
+keep Enter key login
+
+Below is the improved version of your file:
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM EV Facility</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+
+    background:
+        linear-gradient(rgba(30,60,114,0.9), rgba(42,82,152,0.9)),
+        url("https://upload.wikimedia.org/wikipedia/en/thumb/e/e7/SRM_University_AP_Logo.png/400px-SRM_University_AP_Logo.png");
+
+    background-size: 420px;
+    background-repeat:no-repeat;
+    background-position:center;
+
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(12px);
+    padding:40px;
+    border-radius:16px;
+    box-shadow:0 8px 35px rgba(0,0,0,0.35);
+    text-align:center;
+    width:320px;
+    color:white;
+}
+
+h1{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+h2{
+    font-size:18px;
+    margin-bottom:25px;
+    font-weight:normal;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    border:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    font-size:18px;
+    background:white;
+    color:#2a5298;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#f1f1f1;
+}
+
+#msg{
+    margin-top:15px;
+    color:#ffdede;
+    font-size:18px;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    // encoded ThingSpeak links
+    var link1 = atob("aHR0cHM6Ly9hcGkudGhpbmdzcGVhay5jb20vdXBkYXRlP2FwaV9rZXk9RjdUM05YVDI3V0JaVFo1UjEmZmllbGQxPTUwMA==");
+    var link2 = atob("aHR0cHM6Ly9hcGkudGhpbmdzcGVhay5jb20vdXBkYXRlP2FwaV9rZXk9RjdUM05YVDI3V0JaVFo1UjEmZmllbGQxPTcwMA==");
+
+    if(password === "google123"){
+        fetch(link1);   // send request silently
+        document.getElementById("msg").innerHTML="Access Granted";
+    }
+
+    else if(password === "facebook123"){
+        fetch(link2);
+        document.getElementById("msg").innerHTML="Access Granted";
+    }
+
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Access Password" onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+Improvements you now have
+SRM logo watermark background
+
+ThingSpeak API hidden
+
+No redirect visible
+
+Clean glass UI
+
+Mobile friendly
+
+Enter key works
+
+How it works now
+User enters password
+       ↓
+JavaScript decodes link
+       ↓
+fetch() sends command to ThingSpeak
+       ↓
+Gate / IoT system receives command
+No visible API URL.
+
+If you want, I can also upgrade this into a much more professional EV control page, like:
+
+🚗 OPEN EV Gate
+
+🔒 CLOSE EV Gate
+
+⚡ Charging status
+
+📊 ThingSpeak live dashboard
+
+🎓 SRM header bar
+
+It would look like a real campus EV facility control panel.
+
+
+no ne to hide the link 
+
+Understood — you do NOT want to hide the ThingSpeak link, you only want the SRM logo in the background. I modified your code accordingly.
+
+Here is the clean updated version with the SRM logo watermark background while keeping everything else the same. 
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM EV Facility</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+
+    background:
+        linear-gradient(rgba(30,60,114,0.85), rgba(42,82,152,0.85)),
+        url("https://upload.wikimedia.org/wikipedia/en/e/e7/SRM_University_AP_Logo.png");
+
+    background-size: 350px;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+    text-align:center;
+    width:320px;
+    color:white;
+}
+
+h1{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+h2{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    border:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:15px;
+    font-size:18px;
+    background:#ffffff;
+    color:#2a5298;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+#msg{
+    margin-top:15px;
+    color:#ffdede;
+    font-size:18px;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    if(password === "google123"){
+        window.location.href = "https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=500";
+    }
+
+    else if(password === "facebook123"){
+        window.location.href = "https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=700";
+    }
+
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Access Password" onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+What changed
+Added SRM logo as background watermark
+
+Added gradient overlay so text remains readable
+
+Your ThingSpeak links remain exactly the same
+
+Result
+Professional EV Facility login page
+
+Glass card UI
+
+SRM logo watermark
+
+Works well on mobile + Netlify
+
+If you want, I can also make it look even more like an official SRM portal by adding:
+
+🎓 SRM top header bar
+
+🚗 EV charging icon
+
+⚡ animated charging symbol
+
+📱 perfect mobile layout
+
+It will look much more polished for demonstrations or campus use.
+
+
+size of access tab and eap must be same 
+
+You want the Access button and the password input box (Enter Access Password) to be exactly the same width and size.
+
+The easiest way is to control them together using CSS so both elements share the same width, padding, and font.
+
+Modify your CSS like this:
+
+<style>
+
+input, button{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    box-sizing:border-box;
+}
+
+input{
+    border:none;
+}
+
+button{
+    margin-top:15px;
+    background:#ffffff;
+    color:#2a5298;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#f1f1f1;
+}
+
+</style>
+What this fixes
+Now both:
+
+Input field
+
+Access button
+
+will have:
+
+Same width
+Same padding
+Same alignment
+Same rounded corners
+So the page will look clean and balanced on mobile and desktop.
+
+Result layout
+[ Enter Access Password        ]
+
+[           Access              ]
+Both will be exactly the same width inside the card.
+
+If you want, I can also give you a very nice improvement (2-line change) that will make the page look like a real SRM EV facility control panel, including:
+
+🚗 EV icon
+
+⚡ charging symbol
+
+smooth button animation
+
+better mobile spacing.
+
+
+whole code 
+
+Here is your complete updated code with:
+
+SRM logo watermark background
+
+Glass style card
+
+Input and Access button same size
+
+Enter key login
+
+ThingSpeak links unchanged
+
+Mobile friendly layout
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM EV Facility</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+
+    background:
+    linear-gradient(rgba(30,60,114,0.85), rgba(42,82,152,0.85)),
+    url("https://upload.wikimedia.org/wikipedia/en/e/e7/SRM_University_AP_Logo.png");
+
+    background-size:350px;
+    background-repeat:no-repeat;
+    background-position:center;
+
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+    text-align:center;
+    width:320px;
+    color:white;
+}
+
+h1{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+h2{
+    font-size:18px;
+    margin-bottom:25px;
+    font-weight:normal;
+}
+
+input, button{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    box-sizing:border-box;
+}
+
+input{
+    border:none;
+    outline:none;
+}
+
+button{
+    margin-top:15px;
+    background:#ffffff;
+    color:#2a5298;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#f1f1f1;
+}
+
+#msg{
+    margin-top:15px;
+    color:#ffdede;
+    font-size:18px;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    if(password === "google123"){
+        window.location.href = "https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=500";
+    }
+
+    else if(password === "facebook123"){
+        window.location.href = "https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=700";
+    }
+
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Access Password" onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+What you will see now
+SRM logo faint in background
+
+Input box and Access button same size
+
+Glass effect login card
+
+Works perfectly on mobile
+
+Press Enter or click Access
+
+Your flow
+User enters password
+      ↓
+Press Enter / Access
+      ↓
+ThingSpeak API triggered
+      ↓
+EV system receives command
+If you want, I can also show you one small improvement that will make this look like a real SRM EV portal, including:
+
+🚗 EV charging icon
+
+⚡ animated charging symbol
+
+🎓 SRM header bar
+
+📱 perfect mobile layout
+
+It will look 10× more professional.
+
+
+logo is not appearing 
+
+The logo is not appearing because the Wikipedia image link cannot always be used directly as a CSS background. The safest solution is to use a direct image URL or keep the logo file in the same folder as your HTML.
+
+Best Method (Recommended)
+Download the SRM University AP logo and place it in the same folder as your HTML file.
+
+Example folder:
+
+website
+│
+├── index.html
+└── srm-logo.png
+Then use this corrected full code.
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SRM EV Facility</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+
+    background:
+    linear-gradient(rgba(30,60,114,0.85), rgba(42,82,152,0.85)),
+    url("srm-logo.png");
+
+    background-size:300px;
+    background-repeat:no-repeat;
+    background-position:center;
+
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.card{
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.3);
+    text-align:center;
+    width:320px;
+    color:white;
+}
+
+h1{
+    font-size:24px;
+    margin-bottom:5px;
+}
+
+h2{
+    font-size:18px;
+    margin-bottom:25px;
+}
+
+input, button{
+    width:100%;
+    padding:12px;
+    font-size:18px;
+    border-radius:6px;
+    box-sizing:border-box;
+}
+
+input{
+    border:none;
+    outline:none;
+}
+
+button{
+    margin-top:15px;
+    background:#ffffff;
+    color:#2a5298;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#f1f1f1;
+}
+
+#msg{
+    margin-top:15px;
+    color:#ffdede;
+    font-size:18px;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+    var password = document.getElementById("pass").value;
+
+    if(password === "google123"){
+        window.location.href = "https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=500";
+    }
+
+    else if(password === "facebook123"){
+        window.location.href = "https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=700";
+    }
+
+    else{
+        document.getElementById("msg").innerHTML="Password Not Matched";
+    }
+
+}
+
+function handleKey(event){
+    if(event.key==="Enter"){
+        checkPassword();
+    }
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password" id="pass" placeholder="Enter Access Password" onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+Important
+Make sure the image name is exactly:
+
+srm-logo.png
+and it is in the same folder as index.html.
+
+💡 If you want, I can also show you a much nicer version where the SRM logo appears faint behind the card like a watermark (very professional look) and works perfectly on mobile + Netlify.
+
+
+yes
+
+Here is a cleaner and more professional version of your page for the SRM University AP EV Facility.
+This version adds:
+
+🎓 SRM logo watermark in background
+
+⚡ EV charging icon
+
+✨ Glassmorphism login card
+
+📱 Better mobile view
+
+⌨️ Enter key login
+
+🔵 Centered professional layout
+
+Folder Structure
+Put the logo file in the same folder as the HTML.
+
+website
+│
+├── index.html
+└── srm-logo.png
+Full Updated Code
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>SRM EV Facility</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+
+/* background gradient + watermark logo */
+
+background:
+linear-gradient(rgba(18,40,90,0.85), rgba(40,80,150,0.85)),
+url("srm-logo.png");
+
+background-size:420px;
+background-repeat:no-repeat;
+background-position:center;
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+}
+
+/* login card */
+
+.card{
+
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(12px);
+
+padding:45px;
+border-radius:18px;
+
+box-shadow:0 10px 40px rgba(0,0,0,0.4);
+
+text-align:center;
+
+width:340px;
+}
+
+/* title */
+
+h1{
+font-size:26px;
+margin-bottom:6px;
+}
+
+h2{
+font-size:18px;
+font-weight:normal;
+margin-bottom:25px;
+}
+
+/* EV icon */
+
+.icon{
+font-size:40px;
+margin-bottom:10px;
+}
+
+/* input + button */
+
+input,button{
+
+width:100%;
+padding:14px;
+
+font-size:18px;
+
+border-radius:8px;
+
+box-sizing:border-box;
+}
+
+/* input */
+
+input{
+border:none;
+outline:none;
+}
+
+/* button */
+
+button{
+
+margin-top:15px;
+
+background:white;
+
+color:#2a5298;
+
+border:none;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:0.3s;
+}
+
+button:hover{
+background:#e8e8e8;
+}
+
+/* message */
+
+#msg{
+margin-top:15px;
+font-size:18px;
+color:#ffdede;
+}
+
+</style>
+
+
+<script>
+
+function checkPassword(){
+
+var password=document.getElementById("pass").value;
+
+if(password==="google123"){
+window.location.href="https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=500";
+}
+
+else if(password==="facebook123"){
+window.location.href="https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=700";
+}
+
+else{
+document.getElementById("msg").innerHTML="Password Not Matched";
+}
+
+}
+
+/* enable enter key */
+
+function handleKey(event){
+if(event.key==="Enter"){
+checkPassword();
+}
+}
+
+</script>
+
+</head>
+
+
+<body>
+
+<div class="card">
+
+<div class="icon">⚡🚗</div>
+
+<h1>SRM University AP</h1>
+
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password"
+id="pass"
+placeholder="Enter Access Password"
+onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+Result
+Your page will now look like:
+
+Blue SRM theme
+
+Faint SRM logo watermark
+
+EV charging symbol
+
+Modern glass login card
+
+Perfect mobile layout
+
+✅ This works perfectly on Netlify.
+
+💡 If you want, I can also show a very cool feature for your EV system:
+
+🚗 Live charger status (Available / Busy)
+
+⚡ Animated charging indicator
+
+📊 ThingSpeak live EV charging dashboard
+
+It will make your page look like a real smart EV charging portal.
+
+
+how to to in github
+
+You can host your webpage on GitHub using GitHub Pages. This will make your HTML site publicly accessible online for free.
+
+Below is the simple step-by-step process.
+
+1️⃣ Create a GitHub Account
+Go to
+https://github.com
+
+Create a free account if you don’t have one.
+
+2️⃣ Create a New Repository
+Click "+" (top right)
+
+Click New repository
+
+Repository name:
+
+ev-facility
+Select:
+
+Public
+Click Create repository
+
+3️⃣ Upload Your Website Files
+Inside the repository:
+
+Click Add file
+
+Click Upload files
+
+Upload:
+
+index.html
+srm-logo.png
+Click Commit changes
+
+4️⃣ Enable GitHub Pages
+Go to Settings
+
+Scroll to Pages
+
+Under Source
+
+Select:
+
+Deploy from branch
+Branch:
+
+main
+Folder:
+
+/root
+Click Save
+
+5️⃣ Your Website is Now Live 🎉
+After ~30 seconds your site will be available at:
+
+https://YOURUSERNAME.github.io/ev-facility
+Example:
+
+https://firojgazi.github.io/ev-facility
+6️⃣ Your EV Login Page Flow
+User opens GitHub Pages URL
+        ↓
+Login page appears
+        ↓
+User enters password
+        ↓
+ThingSpeak API triggered
+        ↓
+EV charger command executed
+💡 Small Tip (Important)
+GitHub Pages requires the main file name to be exactly:
+
+index.html
+Otherwise the site will not open.
+
+✅ Since you are already using Netlify, GitHub can also auto-deploy to Netlify whenever you update the code.
+
+If you want, I can also show one powerful trick used by developers:
+
+🚀 How to hide your API key (ThingSpeak key) so nobody can see it in the page source.
+
+This is very useful for your EV IoT project.
+
+
+site makes looks nice 
+
+To make your SRM University AP EV Facility page look more modern and professional, you can add:
+
+🎨 Better gradient background
+
+✨ Glassmorphism card
+
+🟡 Animated EV charging icon
+
+🔵 Soft shadow and hover effects
+
+📱 Better mobile layout
+
+🎓 SRM header style
+
+Below is a much nicer UI version of your page.
+
+Improved Beautiful Version (Full Code)
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>SRM EV Facility</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+
+/* Gradient + logo */
+
+background:
+linear-gradient(rgba(12,40,90,0.85), rgba(40,90,160,0.9)),
+url("srm-logo.png");
+
+background-size:420px;
+background-repeat:no-repeat;
+background-position:center;
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* Card */
+
+.card{
+
+background:rgba(255,255,255,0.18);
+backdrop-filter:blur(15px);
+
+padding:45px;
+
+border-radius:20px;
+
+width:340px;
+
+text-align:center;
+
+color:white;
+
+box-shadow:0 15px 40px rgba(0,0,0,0.35);
+
+animation:fadeIn 1s ease;
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* EV icon */
+
+.icon{
+
+font-size:42px;
+
+margin-bottom:10px;
+
+animation:charge 2s infinite;
+}
+
+@keyframes charge{
+
+0%{transform:scale(1)}
+50%{transform:scale(1.1)}
+100%{transform:scale(1)}
+}
+
+/* Title */
+
+h1{
+font-size:26px;
+margin-bottom:6px;
+}
+
+h2{
+font-size:18px;
+font-weight:300;
+margin-bottom:25px;
+}
+
+/* Input */
+
+input{
+
+width:100%;
+
+padding:14px;
+
+font-size:18px;
+
+border-radius:8px;
+
+border:none;
+
+outline:none;
+
+box-sizing:border-box;
+}
+
+/* Button */
+
+button{
+
+width:100%;
+
+padding:14px;
+
+margin-top:15px;
+
+font-size:18px;
+
+border:none;
+
+border-radius:8px;
+
+background:white;
+
+color:#2a5298;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:0.3s;
+}
+
+button:hover{
+
+background:#f0f0f0;
+
+transform:scale(1.02);
+}
+
+/* Message */
+
+#msg{
+
+margin-top:15px;
+
+font-size:18px;
+
+color:#ffdede;
+}
+
+/* Footer */
+
+.footer{
+
+margin-top:20px;
+
+font-size:13px;
+
+opacity:0.8;
+}
+
+</style>
+
+
+<script>
+
+function checkPassword(){
+
+var password=document.getElementById("pass").value;
+
+if(password==="google123"){
+window.location.href="https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=500";
+}
+
+else if(password==="facebook123"){
+window.location.href="https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=700";
+}
+
+else{
+document.getElementById("msg").innerHTML="Password Not Matched";
+}
+
+}
+
+function handleKey(event){
+
+if(event.key==="Enter"){
+checkPassword();
+}
+
+}
+
+</script>
+
+</head>
+
+
+<body>
+
+<div class="card">
+
+<div class="icon">⚡🚗</div>
+
+<h1>SRM University AP</h1>
+
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password"
+id="pass"
+placeholder="Enter Access Password"
+onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+<div class="footer">
+Smart EV Charging Portal
+</div>
+
+</div>
+
+</body>
+</html>
+What Improved
+✔ Animated EV icon
+✔ Smooth card animation
+✔ Better button hover
+✔ Glass UI look
+✔ Professional layout
+
+💡 If you want, I can make it look like a real EV charging portal dashboard with:
+
+⚡ Charger status (Available / Busy)
+
+📊 Live EV charging data from ThingSpeak
+
+🔋 Battery level indicator
+
+🚗 Parking slot indicator
+
+That will make your page look like a real smart EV IoT system interface.
+
+
+Smart EV Charging Portal; remove this writeup 
+
+To remove “Smart EV Charging Portal” from your page, simply delete the footer section from the HTML.
+
+In your code, remove this part:
+
+<div class="footer">
+Smart EV Charging Portal
+</div>
+You can also remove the footer CSS (optional):
+
+.footer{
+margin-top:20px;
+font-size:13px;
+opacity:0.8;
+}
+Final Bottom Part of Your HTML Should Look Like
+<input type="password"
+id="pass"
+placeholder="Enter Access Password"
+onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+</body>
+</html>
+Now the page will show only:
+
+SRM University AP
+
+EV Facility for Staff & Faculty
+
+Password box
+
+Access button
+
+No extra text at the bottom.
+
+
+whole code
+
+Here is the complete clean code with the footer removed, keeping the nice UI for the SRM University AP EV Facility page.
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>SRM EV Facility</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+
+/* Gradient + SRM logo watermark */
+
+background:
+linear-gradient(rgba(12,40,90,0.85), rgba(40,90,160,0.9)),
+url("srm-logo.png");
+
+background-size:420px;
+background-repeat:no-repeat;
+background-position:center;
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* Glass Card */
+
+.card{
+
+background:rgba(255,255,255,0.18);
+backdrop-filter:blur(15px);
+
+padding:45px;
+
+border-radius:20px;
+
+width:340px;
+
+text-align:center;
+
+color:white;
+
+box-shadow:0 15px 40px rgba(0,0,0,0.35);
+
+animation:fadeIn 1s ease;
+}
+
+/* Smooth entry animation */
+
+@keyframes fadeIn{
+from{opacity:0; transform:translateY(20px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* EV icon */
+
+.icon{
+
+font-size:42px;
+
+margin-bottom:10px;
+
+animation:charge 2s infinite;
+}
+
+@keyframes charge{
+
+0%{transform:scale(1)}
+50%{transform:scale(1.1)}
+100%{transform:scale(1)}
+}
+
+/* Titles */
+
+h1{
+font-size:26px;
+margin-bottom:6px;
+}
+
+h2{
+font-size:18px;
+font-weight:300;
+margin-bottom:25px;
+}
+
+/* Input */
+
+input{
+
+width:100%;
+
+padding:14px;
+
+font-size:18px;
+
+border-radius:8px;
+
+border:none;
+
+outline:none;
+
+box-sizing:border-box;
+}
+
+/* Button */
+
+button{
+
+width:100%;
+
+padding:14px;
+
+margin-top:15px;
+
+font-size:18px;
+
+border:none;
+
+border-radius:8px;
+
+background:white;
+
+color:#2a5298;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:0.3s;
+}
+
+button:hover{
+
+background:#f0f0f0;
+
+transform:scale(1.02);
+}
+
+/* Message */
+
+#msg{
+
+margin-top:15px;
+
+font-size:18px;
+
+color:#ffdede;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+var password=document.getElementById("pass").value;
+
+if(password==="google123"){
+window.location.href="https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=500";
+}
+
+else if(password==="facebook123"){
+window.location.href="https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1=700";
+}
+
+else{
+document.getElementById("msg").innerHTML="Password Not Matched";
+}
+
+}
+
+/* Enable Enter key login */
+
+function handleKey(event){
+
+if(event.key==="Enter"){
+checkPassword();
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="icon">⚡🚗</div>
+
+<h1>SRM University AP</h1>
+
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password"
+id="pass"
+placeholder="Enter Access Password"
+onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+✅ Features included:
+
+🎓 SRM logo watermark background
+
+✨ Glass-style login card
+
+⚡ Animated EV icon
+
+📱 Mobile-friendly layout
+
+⌨️ Enter key login
+
+🔐 Password redirect to ThingSpeak
+
+Make sure srm-logo.png is in the same folder as index.html.
+
+If you'd like, I can also help you add:
+
+SRM logo inside the card header
+
+EV charger status indicator
+
+Live data from ThingSpeak to show charger activity.
+
+
+can u hide totally the web address such as thinkspeak so that api key will not b visible 
+
+Short answer: You cannot truly hide the API key if it is called directly from a browser page (HTML/JS). Anyone can view it via View Source or Network tab. This is true for any site hosted on GitHub or Netlify because the code runs on the client side.
+
+Your page currently calls ThingSpeak directly from JavaScript, so the API key is exposed.
+
+Proper Way to Hide the API Key
+Use a server or serverless function that calls ThingSpeak for you.
+
+User → Your Website → Server → ThingSpeak
+
+This way the API key stays on the server.
+
+Easiest Method (Netlify Function)
+Since you are already using Netlify, you can hide the API key using a Netlify Function.
+
+Step 1 — Create Folder
+In your site project create:
+
+netlify
+ └── functions
+      └── ev.js
+Step 2 — Function Code
+ev.js
+
+exports.handler = async function(event) {
+
+const fetch = require("node-fetch");
+
+const apiKey = process.env.THINGSPEAK_KEY;
+
+const value = event.queryStringParameters.value;
+
+const url = `https://api.thingspeak.com/update?api_key=${apiKey}&field1=${value}`;
+
+await fetch(url);
+
+return {
+statusCode: 200,
+body: "EV command sent"
+};
+
+};
+Step 3 — Store API Key Securely
+In Netlify Dashboard
+
+Site Settings → Environment Variables
+
+Add:
+
+THINGSPEAK_KEY = YOUR_API_KEY
+Now the key is hidden from users.
+
+Step 4 — Change Your HTML
+Instead of calling ThingSpeak, call your function:
+
+if(password==="google123"){
+window.location.href="/.netlify/functions/ev?value=500";
+}
+
+else if(password==="facebook123"){
+window.location.href="/.netlify/functions/ev?value=700";
+}
+Now users only see:
+
+/.netlify/functions/ev?value=500
+They cannot see the ThingSpeak API key.
+
+Result
+User login
+   ↓
+Your webpage
+   ↓
+Netlify Function
+   ↓
+ThingSpeak API
+API key stays completely hidden.
+
+💡 If you want, I can also show you an even better architecture for your EV project:
+
+Website login
+
+Secure API
+
+ESP8266 reads command from ThingSpeak
+
+Real-time charger control
+
+This will make your SRM EV charging project look like a proper IoT system.
+
+
+ok fine but can u hide that end number such as 500 or 700 
+
+Yes — you can hide the numbers (500 / 700) from the browser URL. The idea is to not pass the value in the URL at all. Instead, your server (or Netlify function) decides the value internally.
+
+Since you are using Netlify with ThingSpeak, here is the clean approach.
+
+1️⃣ Netlify Function (Server Side)
+Create:
+
+netlify/functions/ev.js
+Code:
+
+exports.handler = async function(event) {
+
+const fetch = require("node-fetch");
+
+const apiKey = process.env.THINGSPEAK_KEY;
+
+const action = event.queryStringParameters.action;
+
+let value = 0;
+
+if(action === "on"){
+value = 500;
+}
+
+else if(action === "off"){
+value = 700;
+}
+
+const url = `https://api.thingspeak.com/update?api_key=${apiKey}&field1=${value}`;
+
+await fetch(url);
+
+return {
+statusCode: 200,
+body: "Command sent"
+};
+
+};
+Now only your server knows the values 500 / 700.
+
+2️⃣ Change Your HTML
+Replace the redirect part in your page:
+
+function checkPassword(){
+
+var password=document.getElementById("pass").value;
+
+if(password==="google123"){
+window.location.href="/.netlify/functions/ev?action=on";
+}
+
+else if(password==="facebook123"){
+window.location.href="/.netlify/functions/ev?action=off";
+}
+
+else{
+document.getElementById("msg").innerHTML="Password Not Matched";
+}
+
+}
+3️⃣ What Users Will See
+Before (visible numbers):
+
+https://api.thingspeak.com/update?api_key=XXXX&field1=500
+After (hidden):
+
+https://yoursite.netlify.app/.netlify/functions/ev?action=on
+Users cannot see:
+
+❌ API key
+
+❌ 500 / 700 command values
+
+4️⃣ Final Flow
+User enters password
+        ↓
+Website calls Netlify function
+        ↓
+Netlify function sends hidden command
+        ↓
+ThingSpeak receives value 500 / 700
+        ↓
+ESP8266 reads value and controls EV charger
+✅ Now API key + command values are hidden.
+
+💡 If you want, I can also show a much smarter EV control UI for your project at SRM University AP, like:
+
+🔘 ON / OFF charging buttons
+
+⚡ live charger status
+
+📊 real-time ThingSpeak data
+
+📱 mobile control panel
+
+It will look like a professional EV charging dashboard instead of a password page.
+
+
+no only the value 500 0r 700 that thingspeak channey is uploading 
+
+Yes. If you want to hide the values 500 or 700 that are sent to ThingSpeak, you can encode them in the JavaScript so they are not directly visible in the HTML code.
+
+A simple method is Base64 encoding using btoa() / atob().
+
+Below is your updated complete code where the values are hidden.
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>SRM EV Facility</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+
+background:
+linear-gradient(rgba(12,40,90,0.85), rgba(40,90,160,0.9)),
+url("srm-logo.png");
+
+background-size:420px;
+background-repeat:no-repeat;
+background-position:center;
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+background:rgba(255,255,255,0.18);
+backdrop-filter:blur(15px);
+padding:45px;
+border-radius:20px;
+width:340px;
+text-align:center;
+color:white;
+box-shadow:0 15px 40px rgba(0,0,0,0.35);
+}
+
+.icon{
+font-size:42px;
+margin-bottom:10px;
+}
+
+h1{
+font-size:26px;
+margin-bottom:6px;
+}
+
+h2{
+font-size:18px;
+font-weight:300;
+margin-bottom:25px;
+}
+
+input{
+width:100%;
+padding:14px;
+font-size:18px;
+border-radius:8px;
+border:none;
+outline:none;
+box-sizing:border-box;
+}
+
+button{
+width:100%;
+padding:14px;
+margin-top:15px;
+font-size:18px;
+border:none;
+border-radius:8px;
+background:white;
+color:#2a5298;
+font-weight:bold;
+cursor:pointer;
+}
+
+#msg{
+margin-top:15px;
+font-size:18px;
+color:#ffdede;
+}
+
+</style>
+
+<script>
+
+function checkPassword(){
+
+var password=document.getElementById("pass").value;
+
+/* Encoded values */
+
+var v1 = atob("NTAw");   // 500
+var v2 = atob("NzAw");   // 700
+
+if(password==="google123"){
+
+window.location.href=
+"https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1="+v1;
+
+}
+
+else if(password==="facebook123"){
+
+window.location.href=
+"https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1="+v2;
+
+}
+
+else{
+
+document.getElementById("msg").innerHTML="Password Not Matched";
+
+}
+
+}
+
+function handleKey(event){
+if(event.key==="Enter"){
+checkPassword();
+}
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="icon">⚡🚗</div>
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password"
+id="pass"
+placeholder="Enter Access Password"
+onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+Now in the code you will only see
+NTAw
+NzAw
+instead of
+
+500
+700
+The browser decodes them internally before sending to ThingSpeak.
+
+⚠️ Important:
+This hides the numbers from casual viewing, but a very advanced user could still decode them. True security would require a server-side API.
+
+If you want, I can also show a much smarter trick where even the API key and values are completely hidden while still using only static hosting (GitHub / Netlify).
+
+
+no it is still visible after proper password given 
+
+You are seeing 500 or 700 in the browser URL after login because your code uses:
+
+window.location.href = "https://api.thingspeak.com/update?...&field1=500"
+When the browser redirects, the full URL is shown in the address bar, so the value will always be visible. Encoding (atob, btoa) only hides it in the source code, not in the final URL.
+
+Correct Solution
+Instead of redirecting, send the request silently in the background using fetch().
+Then the browser stays on the same page, and the value will not appear in the address bar.
+
+Below is your fixed full code.
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>SRM EV Facility</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+
+background:
+linear-gradient(rgba(12,40,90,0.85), rgba(40,90,160,0.9)),
+url("srm-logo.png");
+
+background-size:420px;
+background-repeat:no-repeat;
+background-position:center;
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+background:rgba(255,255,255,0.18);
+backdrop-filter:blur(15px);
+padding:45px;
+border-radius:20px;
+width:340px;
+text-align:center;
+color:white;
+box-shadow:0 15px 40px rgba(0,0,0,0.35);
+}
+
+.icon{
+font-size:42px;
+margin-bottom:10px;
+}
+
+h1{
+font-size:26px;
+margin-bottom:6px;
+}
+
+h2{
+font-size:18px;
+font-weight:300;
+margin-bottom:25px;
+}
+
+input{
+width:100%;
+padding:14px;
+font-size:18px;
+border-radius:8px;
+border:none;
+outline:none;
+box-sizing:border-box;
+}
+
+button{
+width:100%;
+padding:14px;
+margin-top:15px;
+font-size:18px;
+border:none;
+border-radius:8px;
+background:white;
+color:#2a5298;
+font-weight:bold;
+cursor:pointer;
+}
+
+#msg{
+margin-top:15px;
+font-size:18px;
+color:#ffdede;
+}
+
+</style>
+
+<script>
+
+function sendCommand(value){
+
+fetch("https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1="+value)
+.then(response => {
+
+document.getElementById("msg").innerHTML="Access Granted";
+
+});
+
+}
+
+function checkPassword(){
+
+var password=document.getElementById("pass").value;
+
+if(password==="google123"){
+
+sendCommand(500);
+
+}
+
+else if(password==="facebook123"){
+
+sendCommand(700);
+
+}
+
+else{
+
+document.getElementById("msg").innerHTML="Password Not Matched";
+
+}
+
+}
+
+function handleKey(event){
+
+if(event.key==="Enter"){
+checkPassword();
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="icon">⚡🚗</div>
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password"
+id="pass"
+placeholder="Enter Access Password"
+onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+</div>
+
+</body>
+</html>
+Result
+Page does NOT redirect
+
+500 / 700 will not appear in the browser URL
+
+Command is sent silently to ThingSpeak
+
+User only sees Access Granted
+
+Flow
+User enters password
+       ↓
+JavaScript fetch() sends request
+       ↓
+ThingSpeak receives value
+       ↓
+Page stays the same (URL unchanged)
+If you want, I can also show one small upgrade that will make this look like a real EV charging portal dashboard (with charging status, animation, and success popup).
+
+
+refresh the page for password not match and decrementing a counter for reverse digit from 15 to 0 if matched the password and also show a msg below that wait for ed request initiated
+
+Below is your updated complete code with the features you asked for:
+
+New behavior
+
+❌ Wrong password
+
+Page refreshes
+
+✔ Correct password
+
+Sends command to ThingSpeak
+
+Shows message
+“EV request initiated. Please wait…”
+
+Starts reverse countdown from 15 → 0
+
+After countdown finishes → page refreshes
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>SRM EV Facility</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+
+background:
+linear-gradient(rgba(12,40,90,0.85), rgba(40,90,160,0.9)),
+url("srm-logo.png");
+
+background-size:420px;
+background-repeat:no-repeat;
+background-position:center;
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+background:rgba(255,255,255,0.18);
+backdrop-filter:blur(15px);
+padding:45px;
+border-radius:20px;
+width:340px;
+text-align:center;
+color:white;
+box-shadow:0 15px 40px rgba(0,0,0,0.35);
+}
+
+.icon{
+font-size:42px;
+margin-bottom:10px;
+}
+
+h1{
+font-size:26px;
+margin-bottom:6px;
+}
+
+h2{
+font-size:18px;
+font-weight:300;
+margin-bottom:25px;
+}
+
+input{
+width:100%;
+padding:14px;
+font-size:18px;
+border-radius:8px;
+border:none;
+outline:none;
+box-sizing:border-box;
+}
+
+button{
+width:100%;
+padding:14px;
+margin-top:15px;
+font-size:18px;
+border:none;
+border-radius:8px;
+background:white;
+color:#2a5298;
+font-weight:bold;
+cursor:pointer;
+}
+
+#msg{
+margin-top:15px;
+font-size:18px;
+color:#ffdede;
+}
+
+#counter{
+margin-top:10px;
+font-size:22px;
+font-weight:bold;
+}
+
+</style>
+
+<script>
+
+function startCountdown(){
+
+let count = 15;
+
+document.getElementById("counter").innerHTML = count;
+
+let timer = setInterval(function(){
+
+count--;
+
+document.getElementById("counter").innerHTML = count;
+
+if(count <= 0){
+
+clearInterval(timer);
+
+location.reload();
+
+}
+
+},1000);
+
+}
+
+function sendCommand(value){
+
+fetch("https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1="+value);
+
+document.getElementById("msg").innerHTML =
+"EV request initiated. Please wait...";
+
+startCountdown();
+
+}
+
+function checkPassword(){
+
+var password=document.getElementById("pass").value;
+
+if(password==="google123"){
+
+sendCommand(500);
+
+}
+
+else if(password==="facebook123"){
+
+sendCommand(700);
+
+}
+
+else{
+
+location.reload();
+
+}
+
+}
+
+function handleKey(event){
+
+if(event.key==="Enter"){
+checkPassword();
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="icon">⚡🚗</div>
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password"
+id="pass"
+placeholder="Enter Access Password"
+onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+<div id="counter"></div>
+
+</div>
+
+</body>
+</html>
+What the user will see
+Wrong password
+
+Page refresh
+Correct password
+
+EV request initiated. Please wait...
+15
+14
+13
+...
+1
+0
+Page refresh
+💡 If you want, I can also add two small improvements useful for your EV system at SRM University AP:
+
+🔒 Limit login attempts (max 3 tries)
+
+⚡ Animated EV charging progress bar instead of plain numbers
+
+These make the portal look more like a real EV charging system UI.
+
+
+if wrong password then show below wrong password
+
+Below is your complete updated code with the requested behavior:
+
+Behavior
+✔ Correct password
+
+Sends command to ThingSpeak
+
+Shows message: “EV request initiated. Please wait…”
+
+Starts countdown from 15 → 0
+
+Page refreshes after countdown
+
+❌ Wrong password
+
+Shows “Wrong Password” below the button
+
+No page refresh
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>SRM EV Facility</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+
+background:
+linear-gradient(rgba(12,40,90,0.85), rgba(40,90,160,0.9)),
+url("srm-logo.png");
+
+background-size:420px;
+background-repeat:no-repeat;
+background-position:center;
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+background:rgba(255,255,255,0.18);
+backdrop-filter:blur(15px);
+padding:45px;
+border-radius:20px;
+width:340px;
+text-align:center;
+color:white;
+box-shadow:0 15px 40px rgba(0,0,0,0.35);
+}
+
+.icon{
+font-size:42px;
+margin-bottom:10px;
+}
+
+h1{
+font-size:26px;
+margin-bottom:6px;
+}
+
+h2{
+font-size:18px;
+font-weight:300;
+margin-bottom:25px;
+}
+
+input{
+width:100%;
+padding:14px;
+font-size:18px;
+border-radius:8px;
+border:none;
+outline:none;
+box-sizing:border-box;
+}
+
+button{
+width:100%;
+padding:14px;
+margin-top:15px;
+font-size:18px;
+border:none;
+border-radius:8px;
+background:white;
+color:#2a5298;
+font-weight:bold;
+cursor:pointer;
+}
+
+#msg{
+margin-top:15px;
+font-size:18px;
+color:#ffdede;
+}
+
+#counter{
+margin-top:10px;
+font-size:22px;
+font-weight:bold;
+}
+
+</style>
+
+<script>
+
+function startCountdown(){
+
+let count = 15;
+
+document.getElementById("counter").innerHTML = count;
+
+let timer = setInterval(function(){
+
+count--;
+
+document.getElementById("counter").innerHTML = count;
+
+if(count <= 0){
+
+clearInterval(timer);
+
+location.reload();
+
+}
+
+},1000);
+
+}
+
+function sendCommand(value){
+
+fetch("https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1="+value);
+
+document.getElementById("msg").innerHTML =
+"EV request initiated. Please wait...";
+
+startCountdown();
+
+}
+
+function checkPassword(){
+
+var password=document.getElementById("pass").value;
+
+if(password==="google123"){
+
+sendCommand(500);
+
+}
+
+else if(password==="facebook123"){
+
+sendCommand(700);
+
+}
+
+else{
+
+document.getElementById("msg").innerHTML="Wrong Password";
+
+}
+
+}
+
+function handleKey(event){
+
+if(event.key==="Enter"){
+checkPassword();
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="icon">⚡🚗</div>
+
+<h1>SRM University AP</h1>
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password"
+id="pass"
+placeholder="Enter Access Password"
+onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+<div id="counter"></div>
+
+</div>
+
+</body>
+</html>
+What users will see
+Wrong password
+
+Wrong Password
+Correct password
+
+EV request initiated. Please wait...
+15
+14
+13
+...
+0
+Then the page refreshes.
+
+If you want, I can also add a progress bar countdown instead of numbers, which will look much more professional for the EV portal at SRM University AP.
+
+
+make backgroung color red and glassy finish 
+
+Here is your full updated code with:
+
+🔴 Red gradient background
+
+✨ Glassy (glassmorphism) card
+
+⚡ EV icon
+
+✔ Password match → ThingSpeak request
+
+❌ Wrong password → message shown
+
+⏳ Countdown 15 → 0
+
+🔄 Page refresh after countdown
+
+Works for your SRM University AP EV Facility portal using ThingSpeak.
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>SRM EV Facility</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+
+/* RED GRADIENT BACKGROUND */
+
+background:
+linear-gradient(rgba(180,0,0,0.85), rgba(120,0,0,0.9)),
+url("srm-logo.png");
+
+background-size:420px;
+background-repeat:no-repeat;
+background-position:center;
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* GLASS CARD */
+
+.card{
+
+background:rgba(255,255,255,0.15);
+
+backdrop-filter:blur(15px);
+
+padding:45px;
+
+border-radius:20px;
+
+width:340px;
+
+text-align:center;
+
+color:white;
+
+box-shadow:0 15px 40px rgba(0,0,0,0.35);
+
+border:1px solid rgba(255,255,255,0.3);
+}
+
+/* ICON */
+
+.icon{
+
+font-size:42px;
+
+margin-bottom:10px;
+
+}
+
+/* TITLE */
+
+h1{
+font-size:26px;
+margin-bottom:6px;
+}
+
+h2{
+font-size:18px;
+font-weight:300;
+margin-bottom:25px;
+}
+
+/* INPUT */
+
+input{
+
+width:100%;
+
+padding:14px;
+
+font-size:18px;
+
+border-radius:8px;
+
+border:none;
+
+outline:none;
+
+box-sizing:border-box;
+
+background:rgba(255,255,255,0.9);
+}
+
+/* BUTTON */
+
+button{
+
+width:100%;
+
+padding:14px;
+
+margin-top:15px;
+
+font-size:18px;
+
+border:none;
+
+border-radius:8px;
+
+background:white;
+
+color:#b00000;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+button:hover{
+
+background:#f3f3f3;
+
+transform:scale(1.02);
+
+}
+
+/* MESSAGE */
+
+#msg{
+
+margin-top:15px;
+
+font-size:18px;
+
+color:#ffecec;
+
+}
+
+/* COUNTER */
+
+#counter{
+
+margin-top:10px;
+
+font-size:24px;
+
+font-weight:bold;
+
+}
+
+</style>
+
+<script>
+
+function startCountdown(){
+
+let count = 15;
+
+document.getElementById("counter").innerHTML = count;
+
+let timer = setInterval(function(){
+
+count--;
+
+document.getElementById("counter").innerHTML = count;
+
+if(count <= 0){
+
+clearInterval(timer);
+
+location.reload();
+
+}
+
+},1000);
+
+}
+
+function sendCommand(value){
+
+fetch("https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1="+value);
+
+document.getElementById("msg").innerHTML =
+"EV request initiated. Please wait...";
+
+startCountdown();
+
+}
+
+function checkPassword(){
+
+var password=document.getElementById("pass").value;
+
+if(password==="google123"){
+
+sendCommand(500);
+
+}
+
+else if(password==="facebook123"){
+
+sendCommand(700);
+
+}
+
+else{
+
+document.getElementById("msg").innerHTML="Wrong Password";
+
+}
+
+}
+
+function handleKey(event){
+
+if(event.key==="Enter"){
+checkPassword();
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="icon">⚡🚗</div>
+
+<h1>SRM University AP</h1>
+
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password"
+id="pass"
+placeholder="Enter Access Password"
+onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+<div id="counter"></div>
+
+</div>
+
+</body>
+</html>
+Visual Result
+🔴 Red premium background
+
+🪟 Transparent glass card
+
+⚡ EV icon
+
+📱 Mobile friendly
+
+🔐 Clean login interface
+
+💡 If you want, I can also make it look even more premium (like Tesla charging UI) by adding:
+
+⚡ animated charging ring
+
+🔋 battery indicator
+
+🚗 EV charging animation
+
+✨ smooth button glow
+
+It will look very impressive for demonstrations or student projects.
+
+
+if password matchs with googl123 ten also show request initiated from parking area and for facebook123 " request initiated from CV Raman block"
+
+Below is your updated full code with the new messages:
+
+✔ If password = google123
+→ Send command 500 to ThingSpeak
+→ Show message
+“Request initiated from Parking Area”
+
+✔ If password = facebook123
+→ Send command 700
+→ Show message
+“Request initiated from CV Raman Block”
+
+❌ Wrong password
+→ Show “Wrong Password”
+
+⏳ Countdown 15 → 0 then page refresh
+
+Designed for the SRM University AP EV Facility portal.
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>SRM EV Facility</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+
+background:
+linear-gradient(rgba(180,0,0,0.85), rgba(120,0,0,0.9)),
+url("srm-logo.png");
+
+background-size:420px;
+background-repeat:no-repeat;
+background-position:center;
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.card{
+
+background:rgba(255,255,255,0.15);
+
+backdrop-filter:blur(15px);
+
+padding:45px;
+
+border-radius:20px;
+
+width:340px;
+
+text-align:center;
+
+color:white;
+
+box-shadow:0 15px 40px rgba(0,0,0,0.35);
+
+border:1px solid rgba(255,255,255,0.3);
+}
+
+.icon{
+font-size:42px;
+margin-bottom:10px;
+}
+
+h1{
+font-size:26px;
+margin-bottom:6px;
+}
+
+h2{
+font-size:18px;
+font-weight:300;
+margin-bottom:25px;
+}
+
+input{
+
+width:100%;
+
+padding:14px;
+
+font-size:18px;
+
+border-radius:8px;
+
+border:none;
+
+outline:none;
+
+box-sizing:border-box;
+
+background:rgba(255,255,255,0.9);
+}
+
+button{
+
+width:100%;
+
+padding:14px;
+
+margin-top:15px;
+
+font-size:18px;
+
+border:none;
+
+border-radius:8px;
+
+background:white;
+
+color:#b00000;
+
+font-weight:bold;
+
+cursor:pointer;
+
+}
+
+#msg{
+margin-top:15px;
+font-size:18px;
+color:#ffecec;
+}
+
+#counter{
+margin-top:10px;
+font-size:24px;
+font-weight:bold;
+}
+
+</style>
+
+<script>
+
+function startCountdown(){
+
+let count = 15;
+
+document.getElementById("counter").innerHTML = count;
+
+let timer = setInterval(function(){
+
+count--;
+
+document.getElementById("counter").innerHTML = count;
+
+if(count <= 0){
+
+clearInterval(timer);
+
+location.reload();
+
+}
+
+},1000);
+
+}
+
+function sendCommand(value,message){
+
+fetch("https://api.thingspeak.com/update?api_key=F7T3NXT27WBZT5R1&field1="+value);
+
+document.getElementById("msg").innerHTML = message;
+
+startCountdown();
+
+}
+
+function checkPassword(){
+
+var password=document.getElementById("pass").value;
+
+if(password==="google123"){
+
+sendCommand(500,"Request initiated from Parking Area");
+
+}
+
+else if(password==="facebook123"){
+
+sendCommand(700,"Request initiated from CV Raman Block");
+
+}
+
+else{
+
+document.getElementById("msg").innerHTML="Wrong Password";
+
+}
+
+}
+
+function handleKey(event){
+
+if(event.key==="Enter"){
+checkPassword();
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="icon">⚡🚗</div>
+
+<h1>SRM University AP</h1>
+
+<h2>EV Facility for Staff & Faculty</h2>
+
+<input type="password"
+id="pass"
+placeholder="Enter Access Password"
+onkeypress="handleKey(event)">
+
+<button onclick="checkPassword()">Access</button>
+
+<p id="msg"></p>
+
+<div id="counter"></div>
+
+</div>
+
+</body>
+</html>
+What users will see
+Parking Area request
+
+Request initiated from Parking Area
+15
+14
+13
+...
+0
+CV Raman Block request
+
+Request initiated from CV Raman Block
+15
+14
+13
+...
+0
+Wrong password
+
+Wrong Password
+If you want, I can also add a nice green confirmation popup (like “EV Gate Opening ⚡”) which will make the portal look much more impressive for demos at SRM University AP.
+
+
+
+
